@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#14382b">
+
+  <title>Anfrageassistent für Unternehmen &amp; Handwerker | MakerToolHub</title>
+  <meta name="description" content="Digitale Anfrageassistenten für Ihre Website: mehrstufige Projektanfragen statt Kontaktformular. Jetzt die Live-Demo für Garten- und Landschaftsbau testen.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://makertoolshub.com/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MakerToolHub">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://makertoolshub.com/">
+  <meta property="og:title" content="MakerToolHub – Digitale Anfrageassistenten für Unternehmen">
+  <meta property="og:description" content="Mehr passende Anfragen. Weniger Rückfragen. Mehrstufige Anfrageassistenten für die eigene Website – mit interaktiver Live-Demo.">
+  <!-- Hinweis: og-image.png (1200x630) später aus assets/images/og-image.svg exportieren und in assets/images/ ablegen -->
+  <meta property="og:image" content="https://makertoolshub.com/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MakerToolHub – Digitale Anfrageassistenten für Unternehmen">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/widget.css">
+
+  <!-- Strukturierte Daten: nur tatsächlich bekannte Angaben -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://makertoolshub.com/#organization",
+        "name": "MakerToolHub",
+        "url": "https://makertoolshub.com/",
+        "logo": "https://makertoolshub.com/assets/images/logo.svg",
+        "description": "MakerToolHub entwickelt digitale Anfrageassistenten für Unternehmen und Dienstleistungsbetriebe."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://makertoolshub.com/#website",
+        "url": "https://makertoolshub.com/",
+        "name": "MakerToolHub",
+        "inLanguage": "de-DE",
+        "publisher": { "@id": "https://makertoolshub.com/#organization" }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Skripte: klassische Skripte, feste Reihenfolge, gemeinsamer Namespace window.MTH -->
+  <script src="assets/js/data/industries.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/widget.js" defer></script>
+  <script src="assets/js/hero-preview.js" defer></script>
+  <script src="assets/js/industry-previews.js" defer></script>
+  <script src="assets/js/contact-form.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="MakerToolHub – zum Seitenanfang">
+        <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" focusable="false">
+          <rect width="34" height="34" rx="9" fill="#14382b"/>
+          <path d="M8 24V11l9 8 9-8v13" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="26" cy="9" r="2.6" fill="#e8872b"/>
+        </svg>
+        <span class="logo-text">MakerTool<span>Hub</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menü öffnen">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-panel" id="primary-nav">
+        <nav aria-label="Hauptnavigation">
+          <ul class="nav-list">
+            <li><a href="#funktionen">Funktionen</a></li>
+            <li><a href="#branchen">Branchen</a></li>
+            <li><a href="#so-funktionierts">So funktioniert’s</a></li>
+            <li><a href="#preise">Preise</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button class="btn btn-ghost btn-sm" type="button" disabled aria-disabled="true" title="Der Kundenbereich wird später bereitgestellt">
+            Login <span class="badge badge-soon">bald</span>
+          </button>
+          <button class="btn btn-secondary btn-sm" type="button" data-open-demo>Live-Demo testen</button>
+          <a class="btn btn-accent btn-sm" href="#anfrage">Eigenen Assistenten anfragen</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Digitale Anfrageassistenten für Unternehmen</p>
+          <h1 id="hero-title">Mehr passende Anfragen. Weniger Rückfragen.</h1>
+          <p class="lead">Mit digitalen Anfrageassistenten sammeln Sie alle wichtigen Projektinformationen direkt auf Ihrer Website – individuell angepasst an Ihre Dienstleistungen und Ihren Betrieb.</p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button" data-open-demo>Live-Demo ausprobieren</button>
+            <a class="btn btn-secondary btn-lg" href="#anfrage">Eigenen Anfrageassistenten anfragen</a>
+          </div>
+
+          <ul class="trust-list" aria-label="Kurz zusammengefasst">
+            <li><span class="ico-check" aria-hidden="true"></span> Individuell für Ihre Branche</li>
+            <li><span class="ico-check" aria-hidden="true"></span> Einfache Website-Einbindung</li>
+            <li><span class="ico-check" aria-hidden="true"></span> Strukturierte Kundenanfragen</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="mock-browser" role="group" aria-label="Interaktive Vorschau eines Anfrageassistenten auf einer Beispiel-Website">
+            <div class="mock-bar" aria-hidden="true">
+              <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+              <span class="mock-url">ihre-website.de</span>
+            </div>
+            <div class="mock-page">
+              <div class="mock-skeleton" aria-hidden="true">
+                <div class="sk sk-nav"></div>
+                <div class="sk sk-title"></div>
+                <div class="sk sk-line"></div>
+                <div class="sk sk-line sk-short"></div>
+                <div class="sk-row">
+                  <div class="sk sk-box"></div>
+                  <div class="sk sk-box"></div>
+                  <div class="sk sk-box"></div>
+                </div>
+                <div class="sk sk-line"></div>
+                <div class="sk sk-line sk-short"></div>
+              </div>
+              <div class="hero-widget-mount" id="hero-widget">
+                <p class="mount-fallback">Die interaktive Vorschau benötigt JavaScript.</p>
+              </div>
+            </div>
+          </div>
+          <p class="hero-visual-note">
+            Interaktive Vorschau – einfach ausprobieren.
+            <button class="link-btn" type="button" data-open-demo>Vollständige Live-Demo öffnen</button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LIVE-DEMO ===================== -->
+    <section class="section section-alt" id="live-demo" aria-labelledby="demo-title">
+      <div class="container">
+        <div class="demo-grid">
+          <div class="demo-copy">
+            <p class="eyebrow">Live-Demo</p>
+            <h2 id="demo-title">Probieren Sie einen Anfrageassistenten selbst aus</h2>
+            <p class="lead">Die Demo zeigt ein Beispiel für Garten- und Landschaftsbau mit dem fiktiven Betrieb „Muster Gartenbau“. Sie finden den Assistenten als schwebenden Button unten rechts im Browser – oder öffnen ihn hier direkt.</p>
+            <div class="demo-actions">
+              <button class="btn btn-primary btn-lg" type="button" data-open-demo>Demo-Assistenten öffnen</button>
+            </div>
+            <p class="demo-note"><strong>Hinweis:</strong> Die Preisorientierung in der Demo ist eine fiktive Beispielrechnung und kein Angebot. Es werden keine Daten an einen Server übertragen.</p>
+          </div>
+
+          <div class="card demo-card">
+            <h3>Das erwartet Sie in der Demo</h3>
+            <ol class="demo-steps">
+              <li><strong>Projektart</strong> – Mehrfachauswahl per Auswahlkarten</li>
+              <li><strong>Projektgröße</strong> – Flächenklasse und optionale Quadratmeterzahl</li>
+              <li><strong>Zusatzleistungen</strong> – Checkboxen für Zusatzwünsche</li>
+              <li><strong>Zeitraum und Wünsche</strong> – Startzeitpunkt, Freitext, Postleitzahl</li>
+              <li><strong>Kontaktdaten</strong> – mit Datenschutzhinweis</li>
+              <li><strong>Zusammenfassung</strong> – inklusive Demo-Preisorientierung, Kopieren, Drucken und simulierter Absendung</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROBLEM / LÖSUNG ===================== -->
+    <section class="section" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Das Problem</p>
+          <h2 id="problem-title">Warum gewöhnliche Kontaktformulare oft nicht ausreichen</h2>
+          <p class="lead">Ein leeres Nachrichtenfeld überlässt es dem Interessenten, selbst zu entscheiden, was wichtig ist. Das Ergebnis sind Anfragen, mit denen Sie noch nicht arbeiten können.</p>
+        </div>
+
+        <div class="compare">
+          <div class="compare-col compare-before">
+            <h3>Das klassische Kontaktformular</h3>
+            <ul class="mark-list">
+              <li><span class="ico-x" aria-hidden="true"></span> Unvollständige Kundenanfragen</li>
+              <li><span class="ico-x" aria-hidden="true"></span> Fehlende Projektinformationen</li>
+              <li><span class="ico-x" aria-hidden="true"></span> Ständige Rückfragen per Telefon oder E-Mail</li>
+              <li><span class="ico-x" aria-hidden="true"></span> Unklare Anforderungen</li>
+              <li><span class="ico-x" aria-hidden="true"></span> Zeitaufwendige Erstgespräche</li>
+            </ul>
+            <figure class="example-box">
+              <figcaption>Beispielhafte Anfrage</figcaption>
+              <blockquote>„Hallo, wir brauchen Hilfe im Garten. Bitte melden Sie sich.“</blockquote>
+            </figure>
+          </div>
+
+          <div class="compare-col compare-after">
+            <h3>Die Lösung mit MakerToolHub</h3>
+            <ul class="mark-list">
+              <li><span class="ico-check" aria-hidden="true"></span> Schrittweise Projektabfrage</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Individuelle Fragen für Ihren Betrieb</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Strukturierte Anfragen</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Bessere Vorqualifizierung</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Optionale Preisorientierung</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Weniger manuelle Rückfragen</li>
+            </ul>
+            <figure class="example-box example-structured">
+              <figcaption>Beispielhafte strukturierte Anfrage</figcaption>
+              <dl>
+                <div><dt>Projekt</dt><dd>Terrassenbau, Bepflanzung</dd></div>
+                <div><dt>Fläche</dt><dd>250–500 m²</dd></div>
+                <div><dt>Zusatz</dt><dd>Entsorgung, Beleuchtung</dd></div>
+                <div><dt>Start</dt><dd>In 1–3 Monaten</dd></div>
+              </dl>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BRANCHEN ===================== -->
+    <section class="section section-alt" id="branchen" aria-labelledby="branchen-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Branchenbeispiele</p>
+          <h2 id="branchen-title">Für jede Branche andere Fragen</h2>
+          <p class="lead">Ein Dachdecker braucht andere Angaben als ein Umzugsunternehmen. Die Beispiele zeigen, wie unterschiedlich ein Anfrageassistent aufgebaut sein kann. Mit „Beispiel ansehen“ öffnen Sie eine interaktive Vorschau.</p>
+        </div>
+
+        <div class="grid grid-4 industry-grid">
+
+          <article class="card industry-card" id="branche-garten" data-industry="garten">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 56V30"/><path d="M32 38C32 28 24 22 14 22c0 10 7 16 18 16z"/><path d="M32 30c0-9 7-15 17-15 0 9-6 15-17 15z"/><path d="M20 56h24"/></svg>
+            </div>
+            <h3>Garten- und Landschaftsbau</h3>
+            <p>Von der Gartengestaltung bis zur Pflege: Der Assistent erfasst Flächen, gewünschte Arbeiten und Zusatzleistungen.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Fläche, Gartenarbeiten, Pflaster, Bepflanzung</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="garten">Beispiel ansehen</button>
+          </article>
+
+          <article class="card industry-card" id="branche-dach" data-industry="dach">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30L32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M26 54V38h12v16"/></svg>
+            </div>
+            <h3>Dachdecker</h3>
+            <p>Ob Reparatur oder Neueindeckung: Der Assistent klärt Dachform, Dachfläche und Art der Arbeiten vor dem ersten Termin.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Dachfläche, Dachform, Reparatur, Neueindeckung</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="dach">Beispiel ansehen</button>
+          </article>
+
+          <article class="card industry-card" id="branche-reinigung" data-industry="reinigung">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="28" height="44" rx="2"/><path d="M21 19h4M31 19h4M21 29h4M31 29h4M21 39h4M31 39h4"/><path d="M50 14v10M45 19h10"/><path d="M50 36v6M47 39h6"/></svg>
+            </div>
+            <h3>Gebäudereinigung</h3>
+            <p>Der Assistent erfasst Gebäudeart, Größe und gewünschte Reinigungsintervalle, damit Angebote schneller vorbereitet werden können.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Gebäudeart, Quadratmeter, Räume, Reinigungsintervall</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="reinigung">Beispiel ansehen</button>
+          </article>
+
+          <article class="card industry-card" id="branche-maler" data-industry="maler">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="38" height="14" rx="3"/><path d="M48 17h6v16H32v8"/><rect x="28" y="41" width="8" height="14" rx="2"/></svg>
+            </div>
+            <h3>Malerbetriebe</h3>
+            <p>Renovierungsumfang, Räume und Flächen auf einen Blick – damit Sie Angebote auf einer soliden Grundlage erstellen können.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Raumanzahl, Wandfläche, Decken, Renovierungsumfang</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="maler">Beispiel ansehen</button>
+          </article>
+
+          <article class="card industry-card" id="branche-umzug" data-industry="umzug">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22l22-10 22 10v26L32 58 10 48z"/><path d="M10 22l22 10 22-10"/><path d="M32 32v26"/><path d="M21 17l22 10"/></svg>
+            </div>
+            <h3>Umzugsunternehmen</h3>
+            <p>Wohnungsgröße, Etagen und Wege – der Assistent sammelt die Eckdaten, die für eine Umzugsplanung nötig sind.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Wohnungsgröße, Etagen, Start- und Zielort, Zusatzleistungen</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="umzug">Beispiel ansehen</button>
+          </article>
+
+          <article class="card industry-card" id="branche-sanitaer" data-industry="sanitaer">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8C24 20 18 27 18 36a14 14 0 0 0 28 0c0-9-6-16-14-28z"/><path d="M26 38a6 6 0 0 0 6 6"/></svg>
+            </div>
+            <h3>Sanitär- und Heizungsbetriebe</h3>
+            <p>Anlass, Gebäude und Dringlichkeit zuerst klären: So erkennen Sie, ob es um Notfall, Modernisierung oder Neubau geht.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Anlass, Gebäudeart, Heizungsart, Dringlichkeit</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="sanitaer">Beispiel ansehen</button>
+          </article>
+
+          <article class="card industry-card" id="branche-pflaster" data-industry="pflaster">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="14" width="22" height="12" rx="1.5"/><rect x="34" y="14" width="22" height="12" rx="1.5"/><rect x="8" y="30" width="10" height="12" rx="1.5"/><rect x="22" y="30" width="22" height="12" rx="1.5"/><rect x="48" y="30" width="8" height="12" rx="1.5"/><rect x="8" y="46" width="22" height="8" rx="1.5"/><rect x="34" y="46" width="22" height="8" rx="1.5"/></svg>
+            </div>
+            <h3>Pflasterbetriebe</h3>
+            <p>Einfahrt, Terrasse oder Weg: Der Assistent erfasst Fläche, Belag und Untergrund für eine belastbare Ersteinschätzung.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Fläche, Belagsart, Untergrund, Einsatzbereich</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="pflaster">Beispiel ansehen</button>
+          </article>
+
+          <article class="card industry-card" id="branche-fenster" data-industry="fenster">
+            <div class="ind-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="8" width="40" height="48" rx="2"/><path d="M32 8v48M12 32h40"/><path d="M38 22h8M38 44h8"/></svg>
+            </div>
+            <h3>Fensterbauer</h3>
+            <p>Anzahl, Maße und Wünsche zu Material und Verglasung: Der Assistent liefert die Grundlage für ein passendes Aufmaß.</p>
+            <p class="ind-meta"><span>Typische Angaben:</span> Fensteranzahl, Material, Verglasung, Montage</p>
+            <button class="btn btn-secondary btn-sm" type="button" data-industry-preview="fenster">Beispiel ansehen</button>
+          </article>
+
+        </div>
+        <p class="section-footnote">Alle Branchenbeispiele sind fiktive Beispielkonfigurationen zur Veranschaulichung. Die Karten sind so aufgebaut, dass sie später auf eigene Branchen-Unterseiten verlinkt werden können.</p>
+      </div>
+    </section>
+
+    <!-- ===================== SO FUNKTIONIERT'S ===================== -->
+    <section class="section" id="so-funktionierts" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">So funktioniert’s</p>
+          <h2 id="how-title">In vier Schritten zum eigenen Anfrageassistenten</h2>
+          <p class="lead">Der Ablauf ist so geplant, dass Sie nichts programmieren müssen und keinen Zugriff auf Ihre Website herausgeben.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Assistenten auswählen</h3>
+            <p>Sie wählen einen passenden Anfrageassistenten für Ihre Branche als Ausgangspunkt.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Individuell festlegen</h3>
+            <p>Fragen, Farben und Dienstleistungen werden gemeinsam an Ihren Betrieb angepasst.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Einbettungscode erhalten</h3>
+            <p>Sie bekommen einen eigenen Einbettungscode für Ihren Assistenten.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Code einfügen</h3>
+            <p>Sie oder Ihr Website-Betreuer fügen den Code auf Ihrer Website ein.</p>
+          </li>
+        </ol>
+
+        <div class="embed-grid">
+          <div class="embed-copy">
+            <h3>Kein Zugang zu Ihrer Website nötig</h3>
+            <p>Der Betrieb muss MakerToolHub keinen Zugang zu seiner Website geben. Sie erhalten einen eigenen Einbettungscode und können ihn selbst oder durch Ihren Website-Betreuer einfügen lassen.</p>
+            <p>Die spätere Plattform soll Widgets zentral bereitstellen und aktualisieren. Änderungen am Assistenten sollen dadurch möglich sein, ohne dass der Code auf Ihrer Website erneut angepasst werden muss.</p>
+          </div>
+
+          <figure class="code-card">
+            <figcaption class="code-head">
+              <span class="code-title">Beispiel-Einbettungscode</span>
+              <span class="badge badge-later">Illustrative Vorschau</span>
+            </figcaption>
+<pre class="code-block" tabindex="0" aria-label="Illustrativer Beispiel-Einbettungscode"><code>&lt;!-- MakerToolHub: Beispiel (illustrativ) --&gt;
+&lt;script
+  src="https://makertoolshub.com/embed/ihr-assistent.js"
+  data-widget="IHRE-WIDGET-ID"
+  async&gt;&lt;/script&gt;</code></pre>
+            <p class="code-note">Dieser Code ist nur eine Darstellung des geplanten Prinzips. Es handelt sich nicht um eine bereits funktionierende Kundenintegration.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FUNKTIONEN ===================== -->
+    <section class="section section-alt" id="funktionen" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Funktionen</p>
+          <h2 id="features-title">Was ein Anfrageassistent können soll</h2>
+          <p class="lead">Nicht alles davon ist schon verfügbar. Die Kennzeichnung zeigt, was die Live-Demo heute bereits zeigt und was erst mit der vollständigen Plattform folgt.</p>
+        </div>
+
+        <ul class="legend" aria-label="Legende">
+          <li><span class="badge badge-demo">In der Demo</span> Funktioniert bereits in der Live-Demo</li>
+          <li><span class="badge badge-later">Mit der Plattform</span> Wird erst in der vollständigen Plattform bereitgestellt</li>
+        </ul>
+
+        <div class="grid grid-3 feature-grid">
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Mehrstufige Projektassistenten</h3>
+            <p>Besucher werden Schritt für Schritt durch die Anfrage geführt – mit Fortschrittsanzeige und Zurück-Funktion.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-later">Mit der Plattform</span>
+            <h3>Individuelle Fragen</h3>
+            <p>Die Fragen werden auf Ihre Leistungen zugeschnitten. In der Demo sehen Sie vorbereitete Beispielfragen.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Auswahlkarten und Checkboxen</h3>
+            <p>Klare Auswahlmöglichkeiten, die sich auch auf dem Smartphone gut bedienen lassen.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-later">Mit der Plattform</span>
+            <h3>Verzweigte Frageabläufe</h3>
+            <p>Folgefragen, die sich nach den bisherigen Antworten richten, sind für erweiterte Tarife vorgesehen.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Mengen- und Flächenangaben</h3>
+            <p>Flächenklassen und optionale Zahlenfelder für Quadratmeter oder andere Mengen.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Zusatzleistungen</h3>
+            <p>Weitere Leistungen wie Lieferung, Entsorgung oder Folgepflege lassen sich direkt mit anwählen.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Preisorientierungen</h3>
+            <p>Die Demo rechnet eine fiktive Beispielorientierung aus Leistungen und Größe. Sie ist kein Angebot.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-later">Mit der Plattform</span>
+            <h3>Individuelle Berechnungsregeln</h3>
+            <p>Eigene Preisregeln pro Betrieb. In der Demo gelten feste Beispielwerte.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Projektzusammenfassungen</h3>
+            <p>Alle Angaben werden am Ende übersichtlich zusammengefasst und lassen sich noch bearbeiten.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Kopieren und Drucken</h3>
+            <p>Die Zusammenfassung kann in die Zwischenablage kopiert oder ausgedruckt werden.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-later">Mit der Plattform</span>
+            <h3>Strukturierte E-Mail-Anfragen</h3>
+            <p>Die Anfrage soll später sauber gegliedert per E-Mail beim Betrieb ankommen. Die Demo versendet nichts.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-later">Mit der Plattform</span>
+            <h3>Individuelle Firmenfarben</h3>
+            <p>Der Assistent soll in den Farben Ihres Unternehmens erscheinen.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-later">Mit der Plattform</span>
+            <h3>Firmenlogo</h3>
+            <p>Ihr Logo im Kopfbereich des Assistenten für einen einheitlichen Auftritt.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-later">Mit der Plattform</span>
+            <h3>Website-Widget</h3>
+            <p>Einbindung per Code auf Ihrer eigenen Website. Die Demo läuft bisher nur auf dieser Seite.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="badge badge-demo">In der Demo</span>
+            <h3>Mobile Optimierung</h3>
+            <p>Auf Smartphones nutzt der Assistent fast die gesamte Bildschirmfläche und bleibt gut bedienbar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VORTEILE ===================== -->
+    <section class="section" id="vorteile" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Vorteile für Ihren Betrieb</p>
+          <h2 id="benefits-title">Bessere Grundlagen für jedes Erstgespräch</h2>
+          <p class="lead">Ein Anfrageassistent ersetzt kein Gespräch mit dem Kunden. Er sorgt dafür, dass dieses Gespräch besser vorbereitet beginnt.</p>
+        </div>
+
+        <div class="grid grid-3 benefit-grid">
+          <article class="benefit">
+            <h3>Weniger unvollständige Anfragen</h3>
+            <p>Wichtige Angaben werden gezielt abgefragt, statt dem Zufall überlassen zu bleiben.</p>
+          </article>
+          <article class="benefit">
+            <h3>Weniger wiederholte Rückfragen</h3>
+            <p>Grundlegende Informationen liegen vor, bevor Sie sich beim Interessenten melden.</p>
+          </article>
+          <article class="benefit">
+            <h3>Bessere Übersicht über Projekte</h3>
+            <p>Jede Anfrage folgt derselben Struktur und lässt sich leichter vergleichen und einordnen.</p>
+          </article>
+          <article class="benefit">
+            <h3>Professioneller erster Eindruck</h3>
+            <p>Interessenten erleben einen klaren, geführten Ablauf statt eines leeren Textfelds.</p>
+          </article>
+          <article class="benefit">
+            <h3>Einfache Einbindung</h3>
+            <p>Ein Einbettungscode statt Umbau der Website. Ihr bestehender Auftritt bleibt, wie er ist.</p>
+          </article>
+          <article class="benefit">
+            <h3>Abläufe für Ihre Branche</h3>
+            <p>Fragen, Auswahlmöglichkeiten und Berechnungen orientieren sich an Ihren Dienstleistungen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PREISE ===================== -->
+    <section class="section section-alt" id="preise" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Preise</p>
+          <h2 id="pricing-title">Geplante Tarifstruktur</h2>
+          <p class="lead">Die Preise sind derzeit geplante, beispielhafte Testpreise. Sie sind noch nicht buchbar, und Leistungsumfang sowie Vertragsbedingungen stehen noch nicht endgültig fest.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="card price-card" id="preis-starter">
+            <h3>Starter</h3>
+            <p class="price-desc">Für einfache, klar strukturierte Anfragen.</p>
+            <p class="price"><span class="price-amount">39 €</span> <span class="price-unit">pro Monat</span></p>
+            <p class="price-setup">99 € einmalige Einrichtung</p>
+            <ul class="price-list">
+              <li><span class="ico-check" aria-hidden="true"></span> Bis zu 4 Schritte</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Individuelle Fragen</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Firmenfarben und Logo</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Strukturierte E-Mail-Anfragen</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Ein Widget</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="#anfrage" data-package="starter">Individuelles Angebot anfragen</a>
+          </article>
+
+          <article class="card price-card is-featured" id="preis-professional">
+            <p class="price-flag">Inklusive Preisorientierung</p>
+            <h3>Professional</h3>
+            <p class="price-desc">Für ausführlichere Abläufe mit Zusammenfassung.</p>
+            <p class="price"><span class="price-amount">69 €</span> <span class="price-unit">pro Monat</span></p>
+            <p class="price-setup">149 € einmalige Einrichtung</p>
+            <ul class="price-list">
+              <li><span class="ico-check" aria-hidden="true"></span> Bis zu 6 Schritte</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Erweiterte Frageabläufe</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Zusatzleistungen</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Individuelle Preisorientierung</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Projektzusammenfassung</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Ein Widget</li>
+            </ul>
+            <a class="btn btn-accent btn-block" href="#anfrage" data-package="professional">Individuelles Angebot anfragen</a>
+          </article>
+
+          <article class="card price-card" id="preis-business">
+            <h3>Business</h3>
+            <p class="price-desc">Für umfangreiche Anforderungen.</p>
+            <p class="price"><span class="price-amount price-amount-text">Individuelles Angebot</span></p>
+            <p class="price-setup">Preis nach Absprache</p>
+            <ul class="price-list">
+              <li><span class="ico-check" aria-hidden="true"></span> Umfangreiche Anfrageprozesse</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Mehrere Dienstleistungen</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Erweiterte Berechnungsregeln</li>
+              <li><span class="ico-check" aria-hidden="true"></span> Individuelle Anforderungen</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="#anfrage" data-package="business">Individuelles Angebot anfragen</a>
+          </article>
+        </div>
+        <p class="section-footnote">Alle Angaben sind unverbindlich und können sich ändern. Es gibt in dieser Version keine Online-Buchung und keinen Checkout.</p>
+      </div>
+    </section>
+
+    <!-- ===================== ANFRAGEFORMULAR ===================== -->
+    <section class="section" id="anfrage" aria-labelledby="inquiry-title">
+      <div class="container">
+        <div class="inquiry-grid">
+          <div class="inquiry-copy">
+            <p class="eyebrow">Anfrage für Betriebe</p>
+            <h2 id="inquiry-title">Ihr eigener Anfrageassistent – individuell für Ihren Betrieb</h2>
+            <p class="lead">Erzählen Sie uns kurz von Ihrem Unternehmen. Wir prüfen Ihre Anforderungen und melden uns mit einem passenden Konzept und einem individuellen Angebot.</p>
+            <div class="form-notice" role="note">
+              <strong>Demo-Hinweis:</strong> In dieser Version ist noch kein E-Mail-System angeschlossen. Das Formular prüft Ihre Eingaben, überträgt aber nichts. Die echte Übermittlung wird erst nach Einrichtung des E-Mail-Systems aktiviert.
+            </div>
+          </div>
+
+          <form class="card inquiry-form" id="inquiry-form" novalidate data-endpoint="" aria-describedby="inquiry-status">
+            <div class="form-grid">
+
+              <div class="field">
+                <label for="company">Unternehmen <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="company" name="company" autocomplete="organization" required aria-describedby="err-company">
+                <span class="field-error" id="err-company" data-error-for="company"></span>
+              </div>
+
+              <div class="field">
+                <label for="contact">Ansprechpartner <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="contact" name="contact" autocomplete="name" required aria-describedby="err-contact">
+                <span class="field-error" id="err-contact" data-error-for="contact"></span>
+              </div>
+
+              <div class="field">
+                <label for="email">Geschäftliche E-Mail <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" inputmode="email" required aria-describedby="err-email">
+                <span class="field-error" id="err-email" data-error-for="email"></span>
+              </div>
+
+              <div class="field">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" autocomplete="url" inputmode="url" placeholder="www.ihre-website.de" aria-describedby="err-website">
+                <span class="field-error" id="err-website" data-error-for="website"></span>
+              </div>
+
+              <div class="field">
+                <label for="industry">Branche <span class="req" aria-hidden="true">*</span></label>
+                <select id="industry" name="industry" required aria-describedby="err-industry">
+                  <option value="">Bitte auswählen</option>
+                  <option value="Garten- und Landschaftsbau">Garten- und Landschaftsbau</option>
+                  <option value="Dachdecker">Dachdecker</option>
+                  <option value="Gebäudereinigung">Gebäudereinigung</option>
+                  <option value="Malerbetrieb">Malerbetrieb</option>
+                  <option value="Umzugsunternehmen">Umzugsunternehmen</option>
+                  <option value="Sanitär und Heizung">Sanitär und Heizung</option>
+                  <option value="Andere Branche">Andere Branche</option>
+                </select>
+                <span class="field-error" id="err-industry" data-error-for="industry"></span>
+              </div>
+
+              <div class="field">
+                <label for="package">Gewünschtes Paket</label>
+                <select id="package" name="package">
+                  <option value="">Noch unklar</option>
+                  <option value="starter">Starter</option>
+                  <option value="professional">Professional</option>
+                  <option value="business">Business</option>
+                </select>
+              </div>
+
+              <div class="field field-full">
+                <label for="goals">Was soll der Anfrageassistent können? <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="goals" name="goals" rows="4" required aria-describedby="err-goals"></textarea>
+                <span class="field-error" id="err-goals" data-error-for="goals"></span>
+              </div>
+
+              <div class="field field-full">
+                <label for="details">Zusätzliche Informationen</label>
+                <textarea id="details" name="details" rows="3"></textarea>
+              </div>
+
+              <!-- Honeypot gegen Spam: für Menschen unsichtbar, für Skripte sichtbar -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="hp">Dieses Feld bitte leer lassen</label>
+                <input type="text" id="hp" name="hp" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="field field-full">
+                <label class="check-label" for="privacy">
+                  <input type="checkbox" id="privacy" name="privacy" required aria-describedby="err-privacy">
+                  <span>Ich habe die Hinweise zum Datenschutz zur Kenntnis genommen und bin damit einverstanden, dass meine Angaben zur Bearbeitung dieser Anfrage verwendet werden. <em class="inline-note">(Die Datenschutzerklärung wird vor dem Livegang ergänzt.)</em> <span class="req" aria-hidden="true">*</span></span>
+                </label>
+                <span class="field-error" id="err-privacy" data-error-for="privacy"></span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary btn-lg" type="submit">Anfrage prüfen</button>
+              <p class="form-hint"><span class="req" aria-hidden="true">*</span> Pflichtfeld</p>
+            </div>
+
+            <div class="form-status" id="inquiry-status" role="status" aria-live="polite" tabindex="-1"></div>
+            <noscript><p class="form-status is-warning">Für dieses Formular wird JavaScript benötigt.</p></noscript>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Häufige Fragen</h2>
+          <p class="lead">Ehrliche Antworten zum aktuellen Stand. Wir beschreiben keine Funktionen als fertig, die noch nicht entwickelt wurden.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Was ist ein digitaler Anfrageassistent?</summary>
+            <div class="faq-answer">
+              <p>Ein digitaler Anfrageassistent ist ein mehrstufiges Widget auf Ihrer Website. Es führt Besucher Schritt für Schritt durch eine Projektanfrage, fragt die wichtigen Angaben gezielt ab und fasst sie am Ende übersichtlich zusammen.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Wie unterscheidet er sich von einem normalen Kontaktformular?</summary>
+            <div class="faq-answer">
+              <p>Ein Kontaktformular besteht meist aus einem Nachrichtenfeld, in das der Interessent frei schreibt. Der Anfrageassistent stellt gezielte Fragen, bietet Auswahlmöglichkeiten und erfasst Mengen oder Flächen. Dadurch entstehen vollständigere und einheitlich strukturierte Anfragen. Er ist auch kein Chatbot: Es gibt keine freie Unterhaltung, sondern einen klaren, geführten Ablauf.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Kann ich eigene Fragen festlegen?</summary>
+            <div class="faq-answer">
+              <p>Ja, das ist das Ziel: Fragen, Auswahlmöglichkeiten und Dienstleistungen werden auf Ihren Betrieb zugeschnitten. Der Umfang hängt vom Paket ab, im geplanten Starter-Tarif sind es bis zu vier Schritte, im Professional-Tarif bis zu sechs. Die Anpassung ist als begleitete Einrichtung geplant. Ein Selbstbedienungs-Editor ist derzeit nicht verfügbar.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Kann der Assistent eine Preisorientierung berechnen?</summary>
+            <div class="faq-answer">
+              <p>Ja, das ist für die geplanten Tarife ab Professional vorgesehen. Die Live-Demo zeigt eine fiktive Beispielrechnung, damit Sie das Prinzip nachvollziehen können. Sie ist ausdrücklich kein Angebot. Eine Preisorientierung ist immer unverbindlich, und die Berechnungsregeln würden gemeinsam mit Ihnen festgelegt.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Funktioniert das Widget auf WordPress?</summary>
+            <div class="faq-answer">
+              <p>Das Widget ist als einfacher Einbettungscode konzipiert. In WordPress lässt sich ein solcher Code in der Regel über einen HTML-Block oder ein Plugin für eigene Skripte einfügen. Eine Einbindung bei Kunden gab es bisher noch nicht, wir geben daher keine Garantie für jede Konstellation.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Funktioniert es auf Wix oder anderen Website-Systemen?</summary>
+            <div class="faq-answer">
+              <p>Grundsätzlich sollte es überall möglich sein, wo sich eigener Code oder ein Einbettungselement einfügen lässt. Nicht jedes System oder jeder Tarif erlaubt das jedoch. Fragen Sie uns im Zweifel vorab, welches System Sie nutzen. Wir prüfen das, bevor wir Ihnen ein Angebot machen.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Muss ich MakerToolHub Zugriff auf meine Website geben?</summary>
+            <div class="faq-answer">
+              <p>Nein. Sie erhalten einen Einbettungscode und fügen ihn selbst ein oder lassen ihn von Ihrem Website-Betreuer einfügen. Ein Zugang zu Ihrer Website ist dafür nicht vorgesehen.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Wie bekomme ich den Einbettungscode?</summary>
+            <div class="faq-answer">
+              <p>Nach der Einrichtung Ihres Assistenten stellen wir Ihnen den Code zur Verfügung. Ein automatisierter Kundenbereich, in dem Sie den Code selbst abrufen, ist für die spätere Plattform geplant und derzeit noch nicht verfügbar. Der Code auf dieser Seite ist eine reine Beispieldarstellung.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Wie erhalte ich die Kundenanfragen?</summary>
+            <div class="faq-answer">
+              <p>Vorgesehen ist, dass abgeschlossene Anfragen strukturiert per E-Mail bei Ihnen eingehen. Diese Übermittlung ist noch nicht aktiv. Die Demo auf dieser Seite simuliert das Absenden nur und überträgt keine Daten.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Kann das Design an mein Unternehmen angepasst werden?</summary>
+            <div class="faq-answer">
+              <p>Ja, Firmenfarben und Firmenlogo sind in den geplanten Tarifen enthalten. Die Live-Demo zeigt ein festes Beispieldesign in den Farben dieser Website.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Was kostet ein individueller Anfrageassistent?</summary>
+            <div class="faq-answer">
+              <p>Geplant sind derzeit Testpreise ab 39 € pro Monat zuzüglich einer einmaligen Einrichtung ab 99 €, abhängig vom Paket. Diese Preise sind noch nicht endgültig und noch nicht buchbar. Über das Anfrageformular erhalten Sie ein individuelles, unverbindliches Angebot.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Wie lange dauert die Einrichtung?</summary>
+            <div class="faq-answer">
+              <p>Dazu können wir noch keine verbindliche Zusage machen. Die Dauer hängt vom Umfang Ihres Anfrageprozesses ab. Einen realistischen Zeitrahmen nennen wir Ihnen im individuellen Angebot.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo logo-light" href="#top" aria-label="MakerToolHub – zum Seitenanfang">
+            <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" focusable="false">
+              <rect width="34" height="34" rx="9" fill="#ffffff"/>
+              <path d="M8 24V11l9 8 9-8v13" fill="none" stroke="#14382b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="26" cy="9" r="2.6" fill="#e8872b"/>
+            </svg>
+            <span class="logo-text">MakerTool<span>Hub</span></span>
+          </a>
+          <p>MakerToolHub entwickelt digitale Anfrageassistenten für Unternehmen und Dienstleistungsbetriebe. Das Produkt befindet sich im Aufbau.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Produkt">
+          <h2 class="footer-title">Produkt</h2>
+          <ul>
+            <li><a href="#funktionen">Funktionen</a></li>
+            <li><a href="#live-demo">Live-Demo</a></li>
+            <li><a href="#so-funktionierts">So funktioniert’s</a></li>
+            <li><a href="#vorteile">Vorteile</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Branchen">
+          <h2 class="footer-title">Branchen</h2>
+          <ul>
+            <li><a href="#branche-garten">Garten- und Landschaftsbau</a></li>
+            <li><a href="#branche-dach">Dachdecker</a></li>
+            <li><a href="#branche-reinigung">Gebäudereinigung</a></li>
+            <li><a href="#branche-maler">Malerbetriebe</a></li>
+            <li><a href="#branche-umzug">Umzugsunternehmen</a></li>
+            <li><a href="#branche-sanitaer">Sanitär und Heizung</a></li>
+            <li><a href="#branche-pflaster">Pflasterbetriebe</a></li>
+            <li><a href="#branche-fenster">Fensterbauer</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Preise und Kontakt">
+          <h2 class="footer-title">Preise</h2>
+          <ul>
+            <li><a href="#preis-starter">Starter</a></li>
+            <li><a href="#preis-professional">Professional</a></li>
+            <li><a href="#preis-business">Business</a></li>
+          </ul>
+          <h2 class="footer-title footer-title-gap">Kontakt</h2>
+          <ul>
+            <li><a href="#anfrage">Anfrage für Betriebe</a></li>
+            <li><span class="footer-placeholder">Kontaktdaten folgen</span></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© MakerToolHub · Vorabversion mit Demo-Funktionen · Alle Angaben ohne Gewähr</p>
+        <ul class="footer-legal">
+          <li><span class="footer-placeholder" title="Platzhalter: Die Seite wird vor dem Livegang ergänzt">Impressum <small>(Platzhalter, folgt vor Livegang)</small></span></li>
+          <li><span class="footer-placeholder" title="Platzhalter: Die Seite wird vor dem Livegang ergänzt">Datenschutz <small>(Platzhalter, folgt vor Livegang)</small></span></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BRANCHEN-VORSCHAU (Dialog) ===================== -->
+  <dialog class="industry-dialog" id="industry-dialog" aria-labelledby="industry-dialog-title">
+    <div class="industry-dialog-inner">
+      <div class="industry-dialog-head">
+        <div>
+          <p class="eyebrow">Beispielvorschau</p>
+          <h2 id="industry-dialog-title">Branchenbeispiel</h2>
+        </div>
+        <button class="icon-btn" type="button" data-dialog-close aria-label="Vorschau schließen">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+        </button>
+      </div>
+      <p class="industry-dialog-intro" id="industry-dialog-intro"></p>
+      <div class="dialog-widget-mount" id="industry-dialog-mount"></div>
+      <p class="dialog-note">Fiktive Beispielkonfiguration. Es werden keine Daten übertragen. <a href="#anfrage" data-dialog-close>Eigenen Assistenten anfragen</a></p>
+    </div>
+  </dialog>
+
+  <!-- ===================== SCHWEBENDE LIVE-DEMO (wird per JS aufgebaut) ===================== -->
+  <div id="demo-root" class="demo-root"></div>
+
+</body>
+</html>

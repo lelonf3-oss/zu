@@ -1,0 +1,95 @@
+/* ==========================================================================
+   MakerToolHub – Design-Tokens
+   Zentrale Werte für Farben, Typografie, Abstände, Radien und Schatten.
+   ========================================================================== */
+
+:root {
+  /* Markenfarben: dunkles Waldgrün */
+  --green-950: #0a2018;
+  --green-900: #0f2c21;
+  --green-800: #14382b;
+  --green-700: #1d4d3b;
+  --green-600: #2a6650;
+  --green-300: #9db8a9;
+  --green-200: #c6dacf;
+  --green-100: #e3efe8;
+  --green-50:  #f1f7f3;
+
+  /* Neutrale Töne */
+  --white:     #ffffff;
+  --gray-50:   #f6f7f6;
+  --gray-100:  #eceeed;
+  --gray-200:  #dfe3e1;
+  --gray-300:  #c8cecb;
+  --gray-400:  #a3aca8;
+
+  /* Text: dunkles Anthrazit */
+  --ink:       #1f2528;
+  --ink-soft:  #3b4448;
+  --ink-muted: #5a6368;
+
+  /* Akzent: dezentes Orange */
+  --orange-500: #e8872b;
+  --orange-600: #d97a1f;
+  --orange-700: #c96f17;
+  --orange-100: #fdf0e1;
+  --orange-900: #6b3a08;
+
+  /* Rückmeldungen */
+  --danger:     #b3402a;
+  --danger-bg:  #fbeae6;
+  --success:    #1d4d3b;
+  --success-bg: #e3efe8;
+  --info-bg:    #eef3f8;
+  --info:       #2c4a66;
+
+  /* Fokus */
+  --focus: #c96f17;
+
+  /* Typografie (Systemschriften, keine externen Abhängigkeiten) */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  --text-xs:   0.8125rem;
+  --text-sm:   0.9375rem;
+  --text-base: 1rem;
+  --text-md:   1.125rem;
+  --text-lg:   1.25rem;
+  --text-h3:   1.25rem;
+  --text-h2:   clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+  --text-h1:   clamp(2.25rem, 1.5rem + 3.4vw, 3.75rem);
+
+  /* Abstände */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Radien */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Schatten (dezent) */
+  --shadow-sm: 0 1px 2px rgba(15, 44, 33, 0.06), 0 1px 3px rgba(15, 44, 33, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 44, 33, 0.07), 0 12px 32px rgba(15, 44, 33, 0.08);
+  --shadow-lg: 0 20px 60px rgba(15, 44, 33, 0.18);
+
+  /* Layout */
+  --container: 1200px;
+  --container-narrow: 820px;
+  --gutter: clamp(20px, 3vw, 40px);
+  --header-h: 72px;
+
+  /* Bewegung */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 0.15s;
+  --t-base: 0.25s;
+}
