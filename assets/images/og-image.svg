@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#14382b"/>
+  <text x="600" y="280" font-family="system-ui, sans-serif" font-size="72" font-weight="bold" fill="#ffffff" text-anchor="middle">MakerToolHub</text>
+  <text x="600" y="360" font-family="system-ui, sans-serif" font-size="32" fill="#c6dacf" text-anchor="middle">Digitale Anfrageassistenten für Unternehmen</text>
+  <rect x="450" y="420" width="300" height="60" rx="10" fill="#e8872b"/>
+  <text x="600" y="458" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#1f2528" text-anchor="middle">Jetzt Demo testen</text>
+</svg>
