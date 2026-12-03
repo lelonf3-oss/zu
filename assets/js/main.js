@@ -22,15 +22,18 @@ document.addEventListener('DOMContentLoaded', () => {
     window.MTH.industryPreview.init();
   }
 
-  // Floating Demo Launcher
+  // Floating Demo Launcher Setup
   const launcher = document.getElementById('mth-launcher');
-  if (launcher) {
-    const demoRoot = document.createElement('div');
+  let activeWidget = null;
+  let demoRoot = document.querySelector('.demo-root');
+
+  if (launcher && !demoRoot) {
+    demoRoot = document.createElement('div');
     demoRoot.className = 'demo-root';
     document.body.appendChild(demoRoot);
+  }
 
-    let activeWidget = null;
-
+  if (launcher) {
     launcher.addEventListener('click', () => {
       if (activeWidget) {
         // Close
@@ -52,4 +55,26 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  // FIX 1: Live-Demo Buttons ("Live-Demo ausprobieren", "Live-Demo testen")
+  const demoButtons = document.querySelectorAll('[data-action="open-demo"]');
+  demoButtons.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      
+      // 1. Sanft zur Live-Demo Sektion scrollen
+      const demoSection = document.getElementById('live-demo');
+      if (demoSection) {
+        demoSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      // 2. Das Widget öffnen (falls noch nicht offen)
+      if (launcher && !activeWidget) {
+        // Kurze Verzögerung, damit der Scrollvorgang startet, bevor das Widget aufploppt
+        setTimeout(() => {
+          launcher.click();
+        }, 300);
+      }
+    });
+  });
 });
