@@ -1,0 +1,14 @@
+{
+  "name": "MakerToolHub",
+  "short_name": "MakerToolHub",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#14382b",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
