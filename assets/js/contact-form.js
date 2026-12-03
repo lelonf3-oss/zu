@@ -70,7 +70,7 @@ MTH.contactForm = (function() {
         return;
       }
 
-      // Simulate submission
+      // FIX 3: Professionelle Meldung bei erfolgreicher Validierung (ohne Fake-Erfolg)
       const submitBtn = form.querySelector('button[type="submit"]');
       const originalText = submitBtn.textContent;
       submitBtn.disabled = true;
@@ -80,11 +80,12 @@ MTH.contactForm = (function() {
         submitBtn.disabled = false;
         submitBtn.textContent = originalText;
         
-        status.className = 'form-status is-warning';
-        status.innerHTML = '<strong>Demo-Modus:</strong> Das Formular ist bereit für die Anbindung an einen Cloudflare Worker. In dieser Version werden keine Daten an einen Server gesendet. In der finalen Version erhalten Sie hier eine Bestätigung.';
+        // Neutrale Info-Meldung anstelle des alten "Demo-Modus" Textes
+        status.className = 'form-status is-info';
+        status.innerHTML = '<strong>Hinweis zur Übermittlung:</strong> Das Formular ist in dieser Vorschau noch nicht mit einem E-Mail-System verbunden. Es wurden daher keine Daten an einen Server gesendet. Wir bitten um Ihr Verständnis.';
         
         form.reset();
-      }, 1000);
+      }, 800); // Kurze Lade-Simulation für bessere UX
     });
   }
 
