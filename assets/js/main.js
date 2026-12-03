@@ -10,14 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
     window.MTH.contactForm.init();
   }
 
-  if (window.MTH && window.MTH.heroPreview) {
-    window.MTH.heroPreview.init();
-  }
-
-  if (window.MTH && window.MTH.industryPreview) {
-    window.MTH.industryPreview.init();
-  }
-
   let demoRoot = document.getElementById('demo-root') || document.querySelector('.demo-root');
   if (!demoRoot) {
     demoRoot = document.createElement('div');
@@ -53,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
       industry: 'garden',
       companyName: 'Grünwerk Nord',
       widgetTitle: 'Projekt-Assistent',
-      notifyEndpoint: '', // Später z. B. Formspree/Webhook-URL eintragen
+      notifyEndpoint: '',
       onClose: () => {
         if (launcher) launcher.classList.remove('is-open');
         activeWidget = null;
