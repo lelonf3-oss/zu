@@ -14,11 +14,11 @@
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="/site.webmanifest">
 
-  <link rel="stylesheet" href="assets/css/tokens.css?v=3">
-  <link rel="stylesheet" href="assets/css/base.css?v=3">
-  <link rel="stylesheet" href="assets/css/components.css?v=3">
-  <link rel="stylesheet" href="assets/css/layout.css?v=3">
-  <link rel="stylesheet" href="assets/css/widget.css?v=3">
+  <link rel="stylesheet" href="assets/css/tokens.css?v=4">
+  <link rel="stylesheet" href="assets/css/base.css?v=4">
+  <link rel="stylesheet" href="assets/css/components.css?v=4">
+  <link rel="stylesheet" href="assets/css/layout.css?v=4">
+  <link rel="stylesheet" href="assets/css/widget.css?v=4">
 
   <style>
     /* Echte Mini-Website im Hero-Fenster */
@@ -148,7 +148,6 @@
       font-size: 10.5px;
       color: rgba(255,255,255,0.65);
     }
-    /* Kleiner schwebender Widget-Button wie auf einer echten Kunden-Website */
     .demo-site-widget-pill {
       display: inline-flex;
       align-items: center;
@@ -167,6 +166,29 @@
     .demo-site-widget-pill:hover {
       background: #cf7100;
       transform: translateY(-1px);
+    }
+
+    /* Aufklappbares Impressum & Datenschutz im Footer */
+    .legal-box {
+      margin-top: 24px;
+      padding: 18px 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      color: #d9e7de;
+      font-size: 0.86rem;
+      line-height: 1.6;
+    }
+    .legal-box h3 {
+      color: #ffffff;
+      font-size: 1rem;
+      margin: 0 0 8px;
+    }
+    .legal-box p {
+      margin: 0 0 8px;
+    }
+    .legal-box p:last-child {
+      margin-bottom: 0;
     }
   </style>
 </head>
@@ -257,7 +279,7 @@
                 <div class="demo-site-hero">
                   <span class="demo-site-tag">Garten- &amp; Landschaftsbau</span>
                   <h2 class="demo-site-h">Ein Garten, der gepflegt aussieht – ohne dass Sie sich darum kümmern müssen.</h2>
-                  <p class="demo-site-p">Vom regelmäßigen Pflegeservice über frischen Rollrasen bis zur neuen Terrasse: Beschreiben Sie Ihr Projekt in 60 Sekunden und erhalten Sie sofort einen Preisvorschlag.</p>
+                  <p class="demo-site-p">Vom regelmäßigen Pflegeservice über frischen Rollrasen bis zur neuen Terrasse: Beschreiben Sie Ihr Projekt in wenigen Schritten und erhalten Sie sofort einen Preisvorschlag.</p>
                   <div class="demo-site-cta-row">
                     <button type="button" class="demo-site-btn-gold" data-open-demo>Projekt starten</button>
                     <span class="demo-site-btn-outline">Leistungen ansehen</span>
@@ -292,7 +314,7 @@
             </div>
           </div>
           <p class="hero-visual-note">
-            So erscheint das Widget unten rechts auf einer Kunden-Website · <button class="link-btn" type="button" data-open-demo>Jetzt live testen</button>
+            Beispielansicht · <button class="link-btn" type="button" data-open-demo>Beispiel-Assistent unten rechts öffnen</button>
           </p>
         </div>
       </div>
@@ -560,7 +582,8 @@
             <p class="lead">Schicken Sie uns kurz Ihre Eckdaten – wir melden uns mit einem passenden Konzept für Ihren Betrieb.</p>
           </div>
 
-          <form class="card inquiry-form" id="inquiry-form" novalidate data-endpoint="" aria-describedby="inquiry-status">
+          <!-- HIER DEINEN WEB3FORMS ACCESS KEY EINTRAGEN -->
+          <form class="card inquiry-form" id="inquiry-form" novalidate data-access-key="HIER_DEINEN_ACCESS_KEY_EINFUEGEN" aria-describedby="inquiry-status">
             <div class="form-grid">
               <div class="field">
                 <label for="company">Unternehmen <span class="req">*</span></label>
@@ -667,18 +690,34 @@
     <div class="container">
       <div class="footer-bottom">
         <p>© MakerToolHub</p>
+        <ul class="footer-legal">
+          <li><a href="#impressum-box" id="toggle-impressum">Impressum</a></li>
+          <li><a href="#datenschutz-box" id="toggle-datenschutz">Datenschutz</a></li>
+        </ul>
+      </div>
+
+      <!-- HIER DEINEN VORHANDENEN IMPRESSUM-TEXT EINFÜGEN -->
+      <div class="legal-box" id="impressum-box" hidden>
+        <h3>Impressum</h3>
+        <p><strong>Angaben gemäß § 5 TMG / § 55 RStV:</strong></p>
+        <p>[DEIN VORHANDENES IMPRESSUM HIER EINFÜGEN: Name / Firma, Straße &amp; Hausnummer, PLZ &amp; Ort, E-Mail-Adresse, ggf. Steuernummer / USt-IdNr.]</p>
+      </div>
+
+      <!-- HIER DEINEN VORHANDENEN DATENSCHUTZ-TEXT EINFÜGEN -->
+      <div class="legal-box" id="datenschutz-box" hidden>
+        <h3>Datenschutzerklärung</h3>
+        <p>[DEINE VORHANDENE DATENSCHUTZERKLÄRUNG HIER EINFÜGEN: Verantwortlicher, verarbeitete Daten bei Kontakt-/Projektanfragen, Web3Forms als Formular-Dienstleister, Speicherdauer und Betroffenenrechte.]</p>
       </div>
     </div>
   </footer>
 
   <div id="demo-root" class="demo-root"></div>
 
-  <script src="assets/js/core.js?v=3"></script>
-  <script src="assets/js/widget.js?v=3"></script>
-  <script src="assets/js/contact-form.js?v=3"></script>
-  <script src="assets/js/main.js?v=3"></script>
+  <script src="assets/js/core.js?v=4"></script>
+  <script src="assets/js/widget.js?v=4"></script>
+  <script src="assets/js/contact-form.js?v=4"></script>
+  <script src="assets/js/main.js?v=4"></script>
   <script>
-    /* Fallback-Sicherung: Garantiert schwebenden Button + Klick auf alle Demo-Buttons */
     (function() {
       function bootFallback() {
         var demoRoot = document.getElementById('demo-root');
@@ -724,6 +763,26 @@
             }
           });
         });
+
+        var impLink = document.getElementById('toggle-impressum');
+        var impBox = document.getElementById('impressum-box');
+        if (impLink && impBox) {
+          impLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            impBox.hidden = !impBox.hidden;
+            if (!impBox.hidden) impBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          });
+        }
+
+        var dsLink = document.getElementById('toggle-datenschutz');
+        var dsBox = document.getElementById('datenschutz-box');
+        if (dsLink && dsBox) {
+          dsLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            dsBox.hidden = !dsBox.hidden;
+            if (!dsBox.hidden) dsBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          });
+        }
       }
 
       if (document.readyState === 'loading') {
