@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makertoolshub.com/sitemap.xml
